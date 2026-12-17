@@ -4,7 +4,27 @@ title: ""
 permalink: /research/
 ---
 
-<h1 id="foo">Working Papers</h1>
+<h1 id="research-interests">Research interests</h1>
+
+---
+
+[Working papers](#working-papers) · [Publications and accepted papers](#publications)
+
+My research studies the relationship between economic development and the natural environment. I am particularly interested in how societies can navigate trade-offs between improving living standards and protecting the environment, and how we can best adapt to a changing climate. Much of my work focuses on four related areas.
+
+**Economic impacts of climate change.** I study how daily weather and long-term changes in climate affect economic activity and human well-being. I examine why the [economic costs of climate change](https://doi.org/10.1038/s41467-026-73341-4) vary across regions and sectors. These differences help explain who benefits most from reducing emissions and where investments in adaptation have the highest social returns.
+
+**Climate adaptation and the value of information.** I study how individuals and organisations use information to manage weather and climate risks. I am particularly interested in why [weather forecast accuracy varies across countries](https://doi.org/10.1038/s41467-026-77630-w) and where investments in [better infrastructure and better data](https://www.pnas.org/doi/10.1073/pnas.2523372123) could yield the greatest social benefits.
+
+**The political economy of climate action.** I study the economic and political factors that shape the [adoption](https://www.nature.com/articles/s41558-022-01538-8) and [effectiveness](https://www.nature.com/articles/s41558-023-01710-8) of climate policies. I am particularly interested in how governments can design and implement policy instruments that reduce greenhouse gas emissions in ways that are both cost-effective and politically feasible.
+
+**The geography of sustainable development.** I study the relationship between [economic development and environmental quality](https://mlinsenmeier.com/assets/files/Linsenmeier_Deforestation_Tourism_Brazil.pdf). I am particularly interested in better understanding situations with trade-offs between different dimensions of well-being or where the benefits and costs fall on different groups or generations.
+
+Across these research areas, I combine economic theory with insights from the natural science. My empirical work draws on large-scale datasets and econometric methods for causal inference.
+
+---
+
+<h1 id="working-papers">Working Papers</h1>
 
 ---
 
@@ -16,27 +36,26 @@ permalink: /research/
 
 ---
 
-<h1 id="foo">Publications and accepted papers</h1>
+<h1 id="publications">Publications and accepted papers</h1>
 
 ---
 
-**Global inequalities in weather forecasts** (with [Jeffrey Shrader](https://jeffreyshrader.com/)). *Nature Communications*, 2026. [PDF](https://doi.org/10.1038/s41467-026-77630-w). 
+**Global inequalities in weather forecasts** (with [Jeffrey Shrader](https://jeffreyshrader.com/)). *Nature Communications*, 2026. [PDF](https://doi.org/10.1038/s41467-026-77630-w).
 Selected coverage: <a href="https://ourworldindata.org/weather-forecasts" style="color: #b04a00;">Our World in Data</a>, <a href="https://www.resources.org/resources-radio/inequality-in-weather-forecasts-around-the-world-with-jeff-shrader/" style="color: #b04a00;">Resources for the Future</a>, <a href="https://voxdev.org/topic/energy-environment/cloudy-chance-no-clouds-why-weather-forecasts-are-worse-low-income" style="color: #b04a00;">VoxDev</a>, <a href="https://phys.org/news/2026-09-weather-significantly-accurate-poorer-countries.html" style="color: #b04a00;">Phys.org</a>,
 <a href="https://www.ardmediathek.de/video/YWNhN2ZlY2EtNGQ0ZS00MmRlLTgwZjYtMjI5ZWI5NTk2MDlj" style="color: #b04a00;">Hessischer Rundfunk (TV interview)</a>,
-<a href="https://www.deutschlandfunknova.de/nachrichten/weniger-messtationen-wettervorhersagen-in-aermeren-laendern-deutlich-ungenauer
-" style="color: #b04a00;">Deutschlandfunk</a>,
+<a href="https://www.deutschlandfunknova.de/nachrichten/weniger-messtationen-wettervorhersagen-in-aermeren-laendern-deutlich-ungenauer" style="color: #b04a00;">Deutschlandfunk</a>,
 <a href="https://www.faz.net/aktuell/rhein-main/frankfurt/warum-wettervorhersagen-in-reichen-laendern-viel-genauer-sind-accg-201228800.html" style="color: #b04a00;">Frankfurter Allgemeine Zeitung</a>
 
 **Climate policy diffusion across US states** (with [Mitali Das](https://www.imf.org/en/Research/Researcher-CV/Author/Das-Mitali?AuthID=267#Background) and [Gregor Schwerhoff](https://blogs.imf.org/bloggers/gregor-schwerhoff/)). *Energy Economics*, 2026. [PDF](https://doi.org/10.1016/j.eneco.2026.109531)
 
-**Economic specialization and heterogeneous temperature-economy relationships suggest net costs of climate change in Europe** (with [Ben Groom](https://www.lse.ac.uk/granthaminstitute/profile/ben-groom/) and [Sefi Roth](https://www.lse.ac.uk/geography-and-environment/people/academic-staff/sefi-roth)). *Nature Communications*, 2026. [PDF](https://doi.org/10.1038/s41467-026-73341-4). 
+**Economic specialization and heterogeneous temperature-economy relationships suggest net costs of climate change in Europe** (with [Ben Groom](https://www.lse.ac.uk/granthaminstitute/profile/ben-groom/) and [Sefi Roth](https://www.lse.ac.uk/geography-and-environment/people/academic-staff/sefi-roth)). *Nature Communications*, 2026. [PDF](https://doi.org/10.1038/s41467-026-73341-4).
 Selected coverage: <a href="https://www.deutschlandfunk.de/waldbraende-und-klimawandel-hohe-folgekosten-100.html" style="color: #b04a00;">Deutschlandfunk</a>, <a href="https://www.tovima.com/climate/climate-change-is-redrawing-europes-economic-map/" style="color: #b04a00;">To Vima</a>
 
 **LOCC-GER - A georeferenced local climate policy database for Germany** (with [Dennis Abel](https://www.gesis.org/institut/ueber-uns/mitarbeitendenverzeichnis/person/Dennis.Abel), [Stefan Jünger](https://scholar.google.com/citations?user=g6r78TQAAAAJ&hl=en), and Amelie Veit). *Scientific Data*, 2026. [PDF](https://doi.org/10.1038/s41597-026-08183-2)
 
 **A methodology for comprehensive national climate damage assessments applied to the UK** (with [James Rising](https://existencia.org/pro/), [Simon Dietz](https://simondietz.com/), [Marion Dumas](https://mariondumas.github.io/), [Jarmo Kikstra](https://iiasa.ac.at/staff/jarmo-kikstra), [Timothy M. Lenton](https://experts.exeter.ac.uk/19727-tim-lenton)). *Nature Climate Change*, 2026. [PDF](https://www.nature.com/articles/s41558-026-02665-2)
 
-**Weather Forecasts Become More Important for Reducing Mortality as the Climate Warms** (with [Jeffrey Shrader](https://jeffreyshrader.com/), [Stephan Thies](https://www.sipa.columbia.edu/communities-connections/faculty/stephan-thies), [Laura Bakkensen](https://www.laurabakkensen.com/), and [Derek Lemoine](https://www.dereklemoine.com/)). *PNAS*, 2026. [PDF](https://www.pnas.org/doi/10.1073/pnas.2523372123). 
+**Weather Forecasts Become More Important for Reducing Mortality as the Climate Warms** (with [Jeffrey Shrader](https://jeffreyshrader.com/), [Stephan Thies](https://www.sipa.columbia.edu/communities-connections/faculty/stephan-thies), [Laura Bakkensen](https://www.laurabakkensen.com/), and [Derek Lemoine](https://www.dereklemoine.com/)). *PNAS*, 2026. [PDF](https://www.pnas.org/doi/10.1073/pnas.2523372123).
 Selected coverage: <a href="https://www.theweather.com/news/trending/during-extreme-weather-in-a-warming-climate-forecasts-can-save-thousands-of-lives-but-accuracy-is-key.html" style="color: #b04a00;">Meteored</a>, <a href="https://www.earth.com/climate/smarter-forecasts-may-save-thousands-of-lives-as-extreme-heat-rises/" style="color: #b04a00;">Earth.com</a>
 
 **Global variation in the preferred temperature for recreational outdoor activity**. *Journal of Environmental Economics and Management*, 2024. [PDF](https://doi.org/10.1016/j.jeem.2024.103032)
