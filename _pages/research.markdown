@@ -10,17 +10,17 @@ permalink: /research/
 
 [Working papers](#working-papers) · [Publications and accepted papers](#publications)
 
-My research studies the relationship between economic development and the natural environment. I am particularly interested in how societies can navigate trade-offs between improving living standards and protecting the environment, and how we can best adapt to a changing climate. Much of my work focuses on four related areas.
+My research generally studies how societies can navigate trade-offs between economic development and the environment and how we can make them more resilient:
 
-**Economic impacts of climate change.** I study how daily weather and long-term changes in climate affect economic activity and human well-being. I am particularly interested in the distribution of the [costs of climate change](https://doi.org/10.1038/s41467-026-73341-4)  across regions and sectors. This variation reveals who benefits most from reducing emissions and where investments in adaptation may have the highest social returns.
+**Economic impacts of climate change.** I study how daily weather and long-term changes in climate affect economic activity and human well-being. I am particularly interested in the distribution of the [costs of climate change](https://doi.org/10.1038/s41467-026-73341-4)  across regions and sectors. This variation reveals who benefits most from reducing emissions and where investments in adaptation may have the highest returns.
 
-**Climate adaptation and the value of information.** I study how individuals and organisations use information to manage weather and climate risks. I am particularly interested in [the quality of forecast information across countries](https://doi.org/10.1038/s41467-026-77630-w) to better understand where investments in [infrastructure and data](https://www.pnas.org/doi/10.1073/pnas.2523372123) could yield the greatest social benefits.
+**Climate adaptation and the value of information.** I study how individuals and organisations use information to manage weather and climate risks. I am particularly interested in [the quality of forecast information and its variation across countries](https://doi.org/10.1038/s41467-026-77630-w). Better understanding the determinants of forecast quality can reveal where investments in [infrastructure and data](https://www.pnas.org/doi/10.1073/pnas.2523372123) may yield the greatest social benefits.
 
-**The political economy of climate action.** I study the economic and political factors that shape the [adoption](https://www.nature.com/articles/s41558-022-01538-8) and [effectiveness](https://www.nature.com/articles/s41558-023-01710-8) of climate policies. I am particularly interested in better understanding which policies can reduce greenhouse gas emissions in ways that are both cost-effective and politically feasible.
+**The political economy of climate action.** I study the economic and political factors that shape the [adoption](https://www.nature.com/articles/s41558-022-01538-8) and [effectiveness](https://www.nature.com/articles/s41558-023-01710-8) of climate policies in different contexts. This can help us understand which policies can reduce greenhouse gas emissions in ways that are cost-effective and politically feasible.
 
-**The geography of sustainable development.** I study the relationship between [economic development and environmental quality](https://mlinsenmeier.com/assets/files/Linsenmeier_Deforestation_Tourism_Brazil.pdf). I am particularly interested in better understanding how to best navigate situations with trade-offs between different dimensions of well-being.
+**The geography of sustainable development.** I study the relationship between [economic development and environmental quality](https://mlinsenmeier.com/assets/files/Linsenmeier_Deforestation_Tourism_Brazil.pdf). I am particularly interested in trade-offs between competing objectives and how they are shaped by development and economic geography.
 
-Across these research areas, I combine economic theory with insights from the natural science. My empirical work draws on large-scale datasets and econometric methods for causal inference.
+Across these research areas, I combine economic theory and econometric methods for causal inference with insights from the natural science and large-scale datasets.
 
 ---
 
