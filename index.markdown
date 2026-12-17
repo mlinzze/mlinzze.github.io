@@ -9,7 +9,11 @@ author_profile: true
 
 **About me**
 
-I am Professor of Environmental Economics at the [Center for Critical Computational Studies](https://www.c3s-frankfurt.de/) at [Goethe University Frankfurt](https://www.goethe-university-frankfurt.de/en). I am also a [Wübben Foundation Fellow](https://www.wuebben-stiftung-wissenschaft.org/en/home) and a Research Affiliate of the [CESifo Research Network](https://www.ifo.de/en/cesifo/cesifo-homepage). My [research](https://mlinsenmeier.com/research/) focuses on climate change and sustainable development. Drawing on my background in economics and meteorology, I study how societies interact with the natural environment and how policy can improve human well-being. My work involves collaborations with researchers across disciplines and with partners in public policy. Before joining Goethe University, I worked at [Princeton University](https://environment.princeton.edu/) and [Columbia University](https://www.climate.columbia.edu/). I hold a PhD in Environmental Economics from the [London School of Economics and Political Science](https://www.lse.ac.uk/).
+I am an environmental economist. My main research interests are climate change and sustainable development. I work as Professor of Environmental Economics at the [Center for Critical Computational Studies](https://www.c3s-frankfurt.de/) at [Goethe University Frankfurt](https://www.goethe-university-frankfurt.de/en). I am also a [Wübben Foundation Fellow](https://www.wuebben-stiftung-wissenschaft.org/en/home) and a Research Affiliate of the [CESifo Research Network](https://www.ifo.de/en/cesifo/cesifo-homepage).
+
+My [research](https://mlinsenmeier.com/research/) focuses on how societies interact with the natural environment and how policy can improve human well-being. My work involves collaborations with researchers across disciplines and with partners in public policy. 
+
+Before joining Goethe University, I worked at [Princeton University](https://environment.princeton.edu/) and [Columbia University](https://www.climate.columbia.edu/). I hold a PhD in Environmental Economics from the [London School of Economics and Political Science](https://www.lse.ac.uk/).
 
 **Selected current work:**
 
