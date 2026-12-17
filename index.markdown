@@ -9,9 +9,7 @@ author_profile: true
 
 **About me**
 
-I am an environmental economist. My main [research interests](https://mlinsenmeier.com/research/) are climate change and sustainable development. I work as Professor of Environmental Economics at the [Center for Critical Computational Studies](https://www.c3s-frankfurt.de/) at [Goethe University Frankfurt](https://www.goethe-university-frankfurt.de/en).
-
-Before joining Goethe University, I worked at [Princeton University](https://environment.princeton.edu/) and [Columbia University](https://www.climate.columbia.edu/). I hold a PhD in Environmental Economics from the [London School of Economics and Political Science](https://www.lse.ac.uk/).
+I am an environmental economist. My main [research interests](https://mlinsenmeier.com/research/) are climate change and sustainable development. I work as Professor of Environmental Economics at the [Center for Critical Computational Studies](https://www.c3s-frankfurt.de/) at [Goethe University Frankfurt](https://www.goethe-university-frankfurt.de/en), where I am also affiliated with the [Faculty of Economics and Business](https://www.wiwi.uni-frankfurt.de/en/start). I am also a [Wübben Foundation Fellow](https://www.wuebben-stiftung-wissenschaft.org/en/home) and a Research Affiliate of the [CESifo Research Network](https://www.ifo.de/en/cesifo/cesifo-homepage). Before joining Goethe University, I worked at [Princeton University](https://environment.princeton.edu/) and [Columbia University](https://www.climate.columbia.edu/). I hold a PhD in Environmental Economics from the [London School of Economics and Political Science](https://www.lse.ac.uk/).
 
 **Selected current work:**
 

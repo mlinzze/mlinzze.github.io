@@ -10,11 +10,11 @@ permalink: /research/
 
 [Working papers](#working-papers) · [Publications and accepted papers](#publications)
 
-My research generally studies how societies can navigate trade-offs between economic development and the environment and how we can make them more resilient:
+My research generally studies how we can navigate trade-offs between economic development and the environment and how we can make our societies more resilient:
 
 **Economic impacts of climate change.** I study how daily weather and long-term changes in climate affect economic activity and human well-being. I am particularly interested in the distribution of the [costs of climate change](https://doi.org/10.1038/s41467-026-73341-4)  across regions and sectors. This variation reveals who benefits most from reducing emissions and where investments in adaptation may have the highest returns.
 
-**Climate adaptation and the value of information.** I study how individuals and organisations use information to manage weather and climate risks. I am particularly interested in [the quality of forecast information and its variation across countries](https://doi.org/10.1038/s41467-026-77630-w). Better understanding the determinants of forecast quality can reveal where investments in [infrastructure and data](https://www.pnas.org/doi/10.1073/pnas.2523372123) may yield the greatest social benefits.
+**Climate adaptation and the value of information.** I study the use of information to manage weather and climate risks. I am particularly interested in [the quality of forecast information and its variation across countries](https://doi.org/10.1038/s41467-026-77630-w). Better understanding it can reveal where investments in [observation infrastructure](https://www.pnas.org/doi/10.1073/pnas.2523372123) yield the greatest benefits.
 
 **The political economy of climate action.** I study the economic and political factors that shape the [adoption](https://www.nature.com/articles/s41558-022-01538-8) and [effectiveness](https://www.nature.com/articles/s41558-023-01710-8) of climate policies in different contexts. This can help us understand which policies can reduce greenhouse gas emissions in ways that are cost-effective and politically feasible.
 
