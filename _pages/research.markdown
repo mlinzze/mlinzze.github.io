@@ -8,9 +8,7 @@ permalink: /research/
 
 ---
 
-[Working papers](#working-papers) · [Publications and accepted papers](#publications)
-
-My research explores the relationship between economic development and the natural environment. I am particularly interested in how societies can build resilience to a changing climate and navigate trade-offs between improving living standards and protecting the environment. I study how the structure of local economies shapes the economic costs of climate change and how reliable weather forecasts can reduce the health risks of extreme heat. Understanding why some regions are more vulnerable than others helps identify where investments in adaptation could prevent the greatest losses and who stands to benefit most from reducing emissions. I also examine how the distribution of costs and benefits shapes the political feasibility of climate action. I combine economic theory with insights from climate science. My empirical work draws on large datasets and econometric methods for causal inference.
+My research generally focuses on the relationship between economic development and the natural environment. I am particularly interested in how societies can build resilience to a changing climate and how we can navigate trade-offs between improving living standards and protecting the environment. For example, I have studied [how the local economy influences vulnerability to climate change](https://doi.org/10.1038/s41467-026-73341-4) and [how much weather forecasts can reduce the health impacts of extreme heat](https://www.pnas.org/doi/10.1073/pnas.2523372123). Understanding why some regions are more vulnerable than others helps identify where investments in adaptation pay off the most and who benefits from reducing emissions. I have also examined the benefits of climate action and its political feasibility. I generally combine economic theory with insights from the environmental sciences. My empirical work draws on large datasets and econometric methods for causal inference.
 
 ---
 
