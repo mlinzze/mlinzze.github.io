@@ -24,6 +24,14 @@ Across these research areas, I combine economic theory and econometric methods f
 
 ---
 
+<h1 id="working-papers">Research Funding</h1>
+
+---
+
+My research has received funding from the [Wübben Stiftung Wissenschaft](https://www.wuebben-stiftung-wissenschaft.org/en/home), [HORIZON Europe](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en), and the [Volkswagenstiftung](https://www.volkswagenstiftung.de/de), among others.
+
+---
+
 <h1 id="working-papers">Working Papers</h1>
 
 ---
