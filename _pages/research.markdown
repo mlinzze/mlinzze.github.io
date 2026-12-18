@@ -10,25 +10,7 @@ permalink: /research/
 
 [Working papers](#working-papers) · [Publications and accepted papers](#publications)
 
-My research generally studies how we can navigate trade-offs between economic development and the environment and how we can make our societies more resilient:
-
-**Economic impacts of climate change.** I study how daily weather and long-term changes in climate affect economic activity and human well-being. I am particularly interested in the distribution of the [costs of climate change](https://doi.org/10.1038/s41467-026-73341-4)  across regions and sectors. This variation reveals who benefits most from reducing emissions and where investments in adaptation may have the highest returns.
-
-**Climate adaptation and the value of information.** I study the use of information to manage weather and climate risks. I am particularly interested in [the quality of forecast information and its variation across countries](https://doi.org/10.1038/s41467-026-77630-w). Better understanding it can reveal where investments in [observation infrastructure](https://www.pnas.org/doi/10.1073/pnas.2523372123) yield the greatest benefits.
-
-**The political economy of climate action.** I study the economic and political factors that shape the [adoption](https://www.nature.com/articles/s41558-022-01538-8) and [effectiveness](https://www.nature.com/articles/s41558-023-01710-8) of climate policies in different contexts. I am particularly interested in the international dimension of climate policy and its political constraints. This can help us understand which policies can reduce greenhouse gas emissions in ways that are cost-effective and politically feasible.
-
-**The geography of sustainable development.** I study the relationship between [economic development and environmental quality](https://mlinsenmeier.com/assets/files/Linsenmeier_Deforestation_Tourism_Brazil.pdf). I am particularly interested in trade-offs between competing objectives and how they are shaped by economic geography. Understanding these complexities can help us achieve a better balance between living standards and environmental protection.
-
-Across these research areas, I combine economic theory and econometric methods for causal inference with insights from the natural science and large-scale datasets.
-
----
-
-<h1 id="working-papers">Research Funding</h1>
-
----
-
-My research has received funding from the [Wübben Stiftung Wissenschaft](https://www.wuebben-stiftung-wissenschaft.org/en/home), [HORIZON Europe](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en), and the [Volkswagenstiftung](https://www.volkswagenstiftung.de/de), among others.
+My research explores the relationship between economic development and the natural environment. I am particularly interested in how societies can build resilience to a changing climate and navigate trade-offs between improving living standards and protecting the environment. I study how the structure of local economies shapes the economic costs of climate change and how reliable weather forecasts can reduce the health risks of extreme heat. Understanding why some regions are more vulnerable than others helps identify where investments in adaptation could prevent the greatest losses and who stands to benefit most from reducing emissions. I also examine how the distribution of costs and benefits shapes the political feasibility of climate action. I combine economic theory with insights from climate science. My empirical work draws on large datasets and econometric methods for causal inference.
 
 ---
 
@@ -92,3 +74,11 @@ Selected coverage:
 <a href="https://www.imf.org/-/media/files/publications/staff-climate-notes/2024/english/clnea2024004.pdf" style="color: #b04a00;">IMF</a>,
 <a href="https://www.weforum.org/publications/accelerating-an-equitable-transition-policy-guidelines-for-impact/" style="color: #b04a00;">World Economic Forum</a>,
 <a href="https://www.financeministersforclimate.org/sites/default/files/2026-02/CFMCA%20Policy%20Packages%20Report.pdf" style="color: #b04a00;">Coalition of Finance Ministers for Climate Action</a>
+
+---
+
+<h1 id="working-papers">Research Funding</h1>
+
+---
+
+My research has received funding from the [Wübben Stiftung Wissenschaft](https://www.wuebben-stiftung-wissenschaft.org/en/home), [HORIZON Europe](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en), and the [Volkswagenstiftung](https://www.volkswagenstiftung.de/de), among others.
