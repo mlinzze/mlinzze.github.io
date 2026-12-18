@@ -36,3 +36,12 @@ Environmental Economics: Theory and Applications (MSc; Winter 2026/27)
 ---
 
 See my [CV](/assets/files/Linsenmeier_CV.pdf) for a list of earlier courses.
+
+---
+
+<h1 id="foo">Supervision</h1>
+
+---
+
+I am supervising Master's theses at Goethe University. If you are interested in discussing this further, please reach out to me by email.
+

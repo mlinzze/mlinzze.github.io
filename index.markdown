@@ -26,6 +26,7 @@ I am an environmental economist. My main [research interests](https://mlinsenmei
 
 **Selected other activities:**
 
+- I am hiring a PostDoc to join my group from April/September 2027. The job posting will be available here in due course. Application deadline is January 31, 2027.
 - I am organising a workshop on Environmental Economics in Frankfurt on February 4 and 5, 2027. You can find the call for submissions and registration here: [link](/assets/files/Workshop_EnvironmentalEconomics.pdf)
 - The Hessischer Rundfunk invited me to talk about our paper on "Global inequalities in weather forecasts" on live TV ([ARD Mediathek](https://www.ardmediathek.de/video/YWNhN2ZlY2EtNGQ0ZS00MmRlLTgwZjYtMjI5ZWI5NTk2MDlj)).
 - I am co-organising an interdisciplinary Spring School for Early Career Researchers (PhD, Postdoc, advanced MSc) on Critical Computational Literacy for Earth-Nature-Society Futures. More infos [here](https://www.c3s-frankfurt.de/news-events/event/call-for-applications-spring-school-2027).
